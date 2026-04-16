@@ -241,11 +241,11 @@
   "dependencies": {
     "diff-match-patch": "^1.0.5",
     "highlight.js": "^11.9.0",
-    "md-to-pdf": "^5.2.3",
+    "md-to-pdf": "^5.2.5",
     "pdf-lib": "^1.17.1",
     "pdf-parse": "^1.1.1",
     "pdfjs-dist": "^5.4.296",
-    "simple-git": "^3.20.0",
+    "simple-git": "^3.32.3",
     "tesseract.js": "^5.0.2"
   },
   "devDependencies": {
